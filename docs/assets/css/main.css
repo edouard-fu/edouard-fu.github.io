@@ -2605,7 +2605,7 @@ input, select, textarea {
 			}
 
 		.icon.kidneys:before {
-			background-image: url(./../../images/kidney.jpg);
+			background-image: url(../../images/site/kidney.jpg);
 			background-position: center;
 			background-size: 50%;
 			background-repeat: no-repeat;

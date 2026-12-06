@@ -1,1 +1,0 @@
-The main branch contains the recipe for building the Github page, including a template of the page and a preprocessing script. The gh-pages branch is automatically generated from main (every night) and contains the page that is actually hosted on edouard-fu.github.io.

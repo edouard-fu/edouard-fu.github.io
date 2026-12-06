@@ -1,9 +1,14 @@
 {
+  "scripts": {
+    "thumbnails": "node scripts/generate-thumbnails.mjs",
+    "build": "node scripts/build.js"
+  },
   "dependencies": {
     "ejs": "^3.1.10",
-    "fs": "^0.0.1-security",
     "node-fetch": "^3.3.2",
-    "serpapi": "^2.1.0"
+    "pdf-to-img": "^6.3.0",
+    "serpapi": "^2.1.0",
+    "sharp": "^0.35.6"
   },
   "type": "commonjs"
 }
