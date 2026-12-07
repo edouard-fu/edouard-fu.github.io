@@ -185,6 +185,54 @@
 		// Style #1.
 			// ...
 
+		// Infinite loop (desktop): append one copy of all items. Once the scroll
+		// position passes the first set, jump back by exactly one set width; the
+		// view looks identical, so scrolling never reaches an end.
+			if (!browser.mobile)
+				$('.gallery > .inner').each(function() {
+
+					var $inner = $(this),
+						$items = $inner.children('article');
+
+					// Everything already fits? Nothing to loop.
+						if ($items.length < 2 || this.scrollWidth <= this.clientWidth)
+							return;
+
+					var $clones = $items.clone()
+						.addClass('is-clone')
+						.attr('aria-hidden', 'true')
+						.appendTo($inner);
+
+					// Keep the copies out of the lightbox group of the originals.
+						$clones.find('[data-fancybox]').attr('data-fancybox', 'gallery-copy');
+
+					// Distance from the first item to its copy = width of one set.
+						$inner.data('loopWidth', function() {
+							return $clones[0].offsetLeft - $items[0].offsetLeft;
+						});
+
+				});
+
+			var galleryScrollBy = function($inner, delta) {
+
+				var x = $inner.scrollLeft() + delta,
+					loopWidth = $inner.data('loopWidth');
+
+				if (loopWidth) {
+
+					var w = loopWidth();
+
+					if (x >= w)
+						x -= w;
+					else if (x < 0)
+						x += w;
+
+				}
+
+				$inner.scrollLeft(x);
+
+			};
+
 		// Style #2.
 			$('.gallery')
 				.on('wheel', '.inner', function(event) {
@@ -199,7 +247,8 @@
 							delta = Math.max(-25, delta);
 
 					// Scroll.
-						$this.scrollLeft( $this.scrollLeft() + delta );
+						if (delta)
+							galleryScrollBy($this, delta);
 
 				})
 				.on('mouseenter', '.forward, .backward', function(event) {
@@ -213,7 +262,7 @@
 
 					// Start interval.
 						this._gallery_moveIntervalId = setInterval(function() {
-							$inner.scrollLeft( $inner.scrollLeft() + (15 * direction) );
+							galleryScrollBy($inner, 15 * direction);
 						}, 10);
 
 				})
