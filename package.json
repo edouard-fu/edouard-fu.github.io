@@ -4,7 +4,6 @@
     "build": "node scripts/build.js"
   },
   "dependencies": {
-    "ejs": "^3.1.10",
     "node-fetch": "^3.3.2",
     "pdf-to-img": "^6.3.0",
     "serpapi": "^2.1.0",

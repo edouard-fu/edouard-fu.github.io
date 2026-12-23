@@ -15,6 +15,7 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="../assets/css/main.css" />
+		<link rel="stylesheet" href="../assets/css/publications.css" />
 		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
 	</head>
   <body class="is-preload">
@@ -84,31 +85,53 @@
 		  </header>
 		  <!-- Navigation menu End -->
 
-		<!-- Research highlights -->
-		  <section class="wrapper style1 align-left" id="all-publications">
-			<div class="inner material">
+		<!-- Publications (drawn by assets/js/publications.js from data/publications.js) -->
+		<section class="wrapper style1 align-left" id="all-publications">
+			<div class="inner material pubs">
 
 				<h2>Journal publications</h2>
-				<div><%- authorStats %></div>
-				<br>
-				<p>For a summary of research highlights instead, see <a href="../index.html#publications">this overview</a> </p>
 
-				<table>
-					<thead>
-						<tr>
-							<th>Authors</th>
-							<th>Title</th>
-							<th>Journal</th>
-							<th>Date</th>
-							<th>PMID</th>
-						</tr>
-					</thead>
-					<tbody>
-						<%- publicationList %>
-					</tbody>
-				</table>
+				<!-- Stat strip -->
+				<ul class="pub-stats" id="pub-stats"></ul>
+
+				<p>For a summary of research highlights instead, see <a href="../index.html#publications">this overview</a>.</p>
+
+				<!-- Search and filters -->
+				<div class="pub-tools" role="search">
+					<label class="pub-search">
+						<span class="visually-hidden">Search publications</span>
+						<input type="search" id="pub-search" placeholder="Search title, author or journal" autocomplete="off" />
+					</label>
+					<div class="pub-chips" aria-label="Filters">
+						<button type="button" class="pub-chip" data-filter="first" aria-pressed="false">First author</button>
+						<button type="button" class="pub-chip" data-filter="last" aria-pressed="false">Senior author</button>
+						<label class="pub-chip pub-chip--select">
+							<span class="visually-hidden">Journal</span>
+							<select id="pub-journal"><option value="">Journal</option></select>
+						</label>
+						<label class="pub-chip pub-chip--select">
+							<span class="visually-hidden">Topic</span>
+							<select id="pub-topic"><option value="">Topic</option></select>
+						</label>
+						<button type="button" class="pub-clear" id="pub-clear" hidden>Clear filters</button>
+					</div>
+					<p class="pub-count" id="pub-count" aria-live="polite"></p>
+				</div>
+
+				<!-- Jump to year -->
+				<nav class="pub-jump" id="pub-jump" aria-label="Jump to year"></nav>
+
+				<!-- Column headings (shared by all years) -->
+				<div class="pub-colheads" aria-hidden="true">
+					<span>Title</span><span>Journal</span><span>Authors</span><span>PMID</span>
+				</div>
+
+				<div class="pub-list" id="pub-list">
+					<noscript><p>Please enable JavaScript to see the list of publications, or see <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Fu%2C+EL">PubMed</a>.</p></noscript>
+				</div>
+				<p class="pub-empty" id="pub-empty" hidden>No publications match these filters.</p>
 			</div>
-    	</section>
+		</section>
 
     <!-- Scripts -->
     <script src="../assets/js/navbar.js"></script>
@@ -119,6 +142,8 @@
     <script src="../assets/js/breakpoints.min.js"></script>
     <script src="../assets/js/util.js"></script>
     <script src="../assets/js/main.js"></script>
+    <script src="../data/publications.js"></script>
+    <script src="../assets/js/publications.js"></script>
 
   </body>
 </html>
