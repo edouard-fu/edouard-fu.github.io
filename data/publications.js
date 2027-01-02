@@ -168,24 +168,29 @@ window.PUBLICATIONS = {
  ],
  "topics": [
   {
-   "id": "pharmacoepi",
-   "label": "Cardiometabolic and renal pharmacoepidemiology",
-   "count": 57
+   "id": "diagnosis",
+   "label": "Diagnosis",
+   "count": 15
   },
   {
-   "id": "ckd",
-   "label": "Diagnosis and epidemiology of chronic kidney disease",
-   "count": 39
+   "id": "prognosis",
+   "label": "Prognosis",
+   "count": 24
   },
   {
-   "id": "personalized",
-   "label": "Personalized medicine",
-   "count": 10
+   "id": "treatment",
+   "label": "Treatment",
+   "count": 50
+  },
+  {
+   "id": "methods",
+   "label": "Methodological",
+   "count": 11
   },
   {
    "id": "other",
    "label": "Other",
-   "count": 9
+   "count": 4
   }
  ],
  "papers": [
@@ -210,9 +215,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": true,
    "topics": [
-    "pharmacoepi",
-    "ckd",
-    "personalized"
+    "prognosis"
    ]
   },
   {
@@ -229,7 +232,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": true,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -246,7 +249,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": true,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -264,7 +267,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": true,
    "topics": [
-    "pharmacoepi"
+    "methods"
    ]
   },
   {
@@ -286,8 +289,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi",
-    "personalized"
+    "treatment"
    ]
   },
   {
@@ -311,8 +313,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi",
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -350,8 +351,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi",
-    "personalized"
+    "treatment"
    ]
   },
   {
@@ -372,7 +372,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -398,7 +398,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -422,8 +422,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd",
-    "personalized"
+    "prognosis"
    ]
   },
   {
@@ -446,8 +445,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": true,
    "topics": [
-    "ckd",
-    "personalized"
+    "prognosis"
    ]
   },
   {
@@ -473,7 +471,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "other"
+    "prognosis"
    ]
   },
   {
@@ -494,8 +492,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": true,
    "topics": [
-    "pharmacoepi",
-    "personalized"
+    "treatment"
    ]
   },
   {
@@ -517,7 +514,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "treatment"
    ]
   },
   {
@@ -538,7 +535,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -562,7 +559,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -588,7 +585,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -607,7 +604,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "methods"
    ]
   },
   {
@@ -634,7 +631,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -656,8 +653,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd",
-    "personalized"
+    "prognosis"
    ]
   },
   {
@@ -698,7 +694,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -722,7 +718,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -744,7 +740,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -772,7 +768,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "other"
    ]
   },
   {
@@ -790,7 +786,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": true,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -814,7 +810,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -836,7 +832,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -862,8 +858,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd",
-    "personalized"
+    "prognosis"
    ]
   },
   {
@@ -880,7 +875,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": true,
    "topics": [
-    "pharmacoepi"
+    "methods"
    ]
   },
   {
@@ -902,7 +897,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -924,7 +919,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -949,7 +944,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -977,7 +972,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -1002,7 +997,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "other"
+    "prognosis"
    ]
   },
   {
@@ -1026,7 +1021,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "other"
+    "prognosis"
    ]
   },
   {
@@ -1046,7 +1041,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1067,7 +1062,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -1089,7 +1084,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1114,7 +1109,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1154,7 +1149,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1174,7 +1169,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1200,7 +1195,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1223,7 +1218,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1268,7 +1263,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -1292,7 +1287,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -1314,8 +1309,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi",
-    "personalized"
+    "treatment"
    ]
   },
   {
@@ -1337,7 +1331,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1353,7 +1347,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": true,
    "topics": [
-    "ckd"
+    "methods"
    ]
   },
   {
@@ -1371,7 +1365,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -1396,7 +1390,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -1490,7 +1484,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -1508,7 +1502,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1528,7 +1522,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1549,7 +1543,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -1570,7 +1564,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1585,7 +1579,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": true,
    "topics": [
-    "pharmacoepi"
+    "methods"
    ]
   },
   {
@@ -1610,7 +1604,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1635,7 +1629,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -1657,7 +1651,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1674,7 +1668,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1693,7 +1687,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1710,7 +1704,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1731,7 +1725,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1753,7 +1747,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1774,7 +1768,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis"
    ]
   },
   {
@@ -1794,7 +1788,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1819,7 +1813,8 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "ckd"
+    "diagnosis",
+    "prognosis"
    ]
   },
   {
@@ -1836,7 +1831,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1858,7 +1853,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1895,7 +1890,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "ckd"
+    "methods"
    ]
   },
   {
@@ -1924,7 +1919,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1948,7 +1943,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -1971,7 +1966,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "other"
    ]
   },
   {
@@ -1994,7 +1989,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -2015,7 +2010,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2047,7 +2042,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -2064,7 +2059,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2084,7 +2079,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2106,7 +2101,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2127,7 +2122,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2149,7 +2144,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -2176,7 +2171,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2199,7 +2194,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2220,7 +2215,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "methods"
    ]
   },
   {
@@ -2242,7 +2237,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2261,7 +2256,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd"
+    "treatment"
    ]
   },
   {
@@ -2283,8 +2278,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "ckd",
-    "personalized"
+    "prognosis"
    ]
   },
   {
@@ -2303,7 +2297,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "other"
+    "treatment"
    ]
   },
   {
@@ -2326,7 +2320,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2347,7 +2341,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2368,7 +2362,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "methods"
    ]
   },
   {
@@ -2390,7 +2384,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "methods"
    ]
   },
   {
@@ -2406,7 +2400,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "methods"
    ]
   },
   {
@@ -2426,7 +2420,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2453,7 +2447,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "other"
+    "treatment"
    ]
   },
   {
@@ -2477,7 +2471,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "other"
+    "treatment"
    ]
   },
   {
@@ -2501,7 +2495,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "other"
+    "prognosis"
    ]
   },
   {
@@ -2530,7 +2524,7 @@ window.PUBLICATIONS = {
    "isFirst": false,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "treatment"
    ]
   },
   {
@@ -2551,7 +2545,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "ckd"
+    "prognosis"
    ]
   },
   {
@@ -2571,7 +2565,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "methods"
    ]
   },
   {
@@ -2594,7 +2588,7 @@ window.PUBLICATIONS = {
    "isFirst": true,
    "isLast": false,
    "topics": [
-    "pharmacoepi"
+    "prognosis"
    ]
   }
  ]
