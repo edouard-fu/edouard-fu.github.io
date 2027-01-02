@@ -11,43 +11,11 @@ const ME = 'Fu EL';
 // Papers where Edouard is shared first author although not listed first.
 const SHARED_FIRST_AUTHOR = ['34826514', '36280224'];
 
-// Topics for the filter on the publications page: the research lines on the home page.
-// Each paper's topics are set by hand in scripts/paper-topics.csv (pmid,topics,title;
-// several topics separated by ";"). Papers not in that file yet get a guess based on
-// keywords in the title, and the build log lists them so you can add them to the file.
-const TOPICS = [
-    { id: 'pharmacoepi', label: 'Cardiometabolic and renal pharmacoepidemiology',
-      pattern: /target trial|emulat|causal|propensity|weighting|pharmaco|inhibitor|agonist|versus|\bvs\.?\b|drug|medication|therap|treat|stopping|initiat|anticoagul|metformin|statin/i },
-    { id: 'ckd', label: 'Diagnosis and epidemiology of chronic kidney disease',
-      pattern: /glomerular filtration|\be?GFR\b|CKD|chronic kidney disease|cystatin|creatinine|albuminuria|kidney function|kidney health/i },
-    { id: 'personalized', label: 'Personalized medicine',
-      pattern: /heterogene|personali[sz]|individuali[sz]|prediction|risk equation|risk score|risk-based|machine learning|subgroup/i },
-    { id: 'other', label: 'Other', pattern: null },
-];
-const TOPIC_FILE = path.join(__dirname, 'paper-topics.csv');
-
-// pmid -> [topic ids], from scripts/paper-topics.csv
-const readTopicFile = () => {
-    const known = new Set(TOPICS.map((topic) => topic.id));
-    const map = new Map();
-    if (!fs.existsSync(TOPIC_FILE)) return map;
-    fs.readFileSync(TOPIC_FILE, 'utf-8').split(/\r?\n/).slice(1).forEach((line) => {
-        const [pmid, topics] = line.split(',');
-        if (!pmid || !topics) return;
-        const ids = topics.split(';').map((t) => t.trim()).filter(Boolean);
-        ids.filter((id) => !known.has(id)).forEach((id) =>
-            console.warn(`paper-topics.csv: unknown topic "${id}" for PMID ${pmid}`));
-        map.set(pmid.trim(), ids.filter((id) => known.has(id)));
-    });
-    return map;
-};
-const TOPIC_MAP = readTopicFile();
-
-const guessTopics = (title) => {
-    const ids = TOPICS.filter((topic) => topic.pattern && topic.pattern.test(title)).map((topic) => topic.id);
-    return ids.length ? ids : ['other'];
-};
-
+// Topics (filter on the publications page): see scripts/topics.js.
+const { TOPICS, readLabels, createClassifier } = require('./topics');
+const LABELS = readLabels();
+const TOPIC_MAP = new Map(LABELS.map((label) => [label.pmid, label.topics]));
+const guessTopics = createClassifier(LABELS);
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 const getJsonFromUrl = async (url) => {
@@ -71,6 +39,7 @@ const toPaper = (record) => {
     const [year, month] = record.sortpubdate.split(/[/ ]/);
     const inPress = !record.volume;
     const title = record.title.trim().replace(/\.$/, '');
+    const guess = TOPIC_MAP.has(record.uid) ? null : guessTopics(title);
 
     return {
         pmid: record.uid,
@@ -84,8 +53,8 @@ const toPaper = (record) => {
         inPress,
         isFirst: myIndex === 0 || SHARED_FIRST_AUTHOR.includes(record.uid),
         isLast: lastAuthor === ME,
-        topics: TOPIC_MAP.get(record.uid) ?? guessTopics(title),
-        topicsGuessed: !TOPIC_MAP.has(record.uid),
+        topics: guess ? guess.topics : TOPIC_MAP.get(record.uid),
+        guess,
     };
 };
 
@@ -100,8 +69,13 @@ const scrapePubmed = async () => {
         .map((uid) => toPaper(summary.result[uid]))
         .sort((a, b) => b.sortDate.localeCompare(a.sortDate));
 
-    papers.filter((p) => p.topicsGuessed).forEach((p) => console.warn(
-        `New paper not in scripts/paper-topics.csv, guessed topic(s) "${p.topics.join(';')}": ${p.pmid},${p.title}`));
+    // Explain each guess, and give the line to paste into scripts/paper-topics.csv.
+    papers.filter((p) => p.guess).forEach((p) => console.warn([
+        `New paper not in scripts/paper-topics.csv: "${p.title}"`,
+        `  guessed: ${p.topics.join(';')}   keywords: ${p.guess.keywords.join(';') || 'none'}`,
+        ...p.guess.neighbours.map((n) => `  similar (${n.similarity.toFixed(2)}): ${n.topics.join(';')} - ${n.title.slice(0, 90)}`),
+        `  add to the file: ${p.pmid},${p.topics.join(';')},${p.title}`,
+    ].join('\n')));
 
     // Journals for the filter menu, most frequent first
     const journalCounts = new Map();
@@ -184,7 +158,7 @@ const main = async () => {
         stats,
         journals: pubs.journals,
         topics: pubs.topics,
-        papers: pubs.papers.map(({ sortDate, topicsGuessed, date, inPress, ...paper }) => paper),
+        papers: pubs.papers.map(({ sortDate, guess, date, inPress, ...paper }) => paper),
     };
     fs.mkdirSync(path.dirname(DATA_FILE), { recursive: true });
     fs.writeFileSync(DATA_FILE,

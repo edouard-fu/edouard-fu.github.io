@@ -224,7 +224,7 @@
 		});
 
 		updateMenuCounts(journalSelect, journalCounts, true);
-		updateMenuCounts(topicSelect, topicCounts, false); // research lines keep their order
+		updateMenuCounts(topicSelect, topicCounts, false); // topics keep their order
 
 		years.forEach(function (section) {
 			var visible = section.querySelectorAll('tr.pub:not([hidden])').length;
